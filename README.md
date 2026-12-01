@@ -6,11 +6,11 @@
 </h1>
 <h4 align="center">Never miss a stream again</h4>
 
-<a href="https://addons.mozilla.org/en-US/firefox/addon/twitch-live-channels/" >
-    <p align="center">
-        <img src="https://user-images.githubusercontent.com/16526701/157332469-4025c054-5a4e-4334-9eb7-2750a1a6c007.png" alt="Get Twitch Live Channels for firefox"/>
-    </p>
-</a>
+<p align="center">
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/twitch-live-channels/">
+    <img src="https://user-images.githubusercontent.com/16526701/157332469-4025c054-5a4e-4334-9eb7-2750a1a6c007.png" alt="Get Twitch Live Channels for Firefox">
+  </a>
+</p>
 
 __Twitch Live Channels__ is a browser extension that will help you keep track of who is 🔴 LIVE out of the channels you follow on [__Twitch__](https://twitch.tv/).
 

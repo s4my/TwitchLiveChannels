@@ -3,7 +3,7 @@ TODO.md
 *.pur
 design/
 screenshots/
-Releases/
+releases/
 build/
 config/
 node_modules/
